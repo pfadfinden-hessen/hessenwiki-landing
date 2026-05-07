@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+@import '@skeletonlabs/skeleton';
+@import './theme.css';
+
+@font-face {
+	font-family: 'Immenhausen';
+	src: url('/Immenhausen-Regular.ttf') format('truetype');
+	font-weight: normal;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'einfachBdP';
+	src: url('/einfachBdP-Klassisch.otf') format('opentype');
+	font-weight: normal;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'MARKS';
+	src: url('/MARKS.otf') format('opentype');
+	font-weight: normal;
+	font-style: normal;
+}
